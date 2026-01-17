@@ -1,0 +1,8 @@
+**/node_modules/
+**/dist/
+server/uploads/*
+!server/uploads/.gitkeep
+server/data/*.json
+*.log
+.DS_Store
+client/.vite/
